@@ -1,4 +1,4 @@
-## Commands:
+## Commands
 | Command | Description |
 |:-|-|
 | help | display the help menu |
