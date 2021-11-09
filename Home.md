@@ -3,6 +3,7 @@
 | Command | Description |
 |:-|-|
 | help | display the help menu |
+| [command] | command to run once connected (use quotations if more than 2 words) |
 
 ## Options
 | Option | Description | Default |
