@@ -28,7 +28,7 @@
 | -H, --host | set the host for that session | localhost |
 | -P, --port | set the port for that session | 25575 |
 | -p, --password | set password for that session | password |
-| --protocol | set the protocol for that session | TCP |
+| --protocol | set the protocol for that session (TCP or UDP)| TCP |
 | -c, --challenge <true/false> | set the challenge protocol for that session | true |
 | -S, --save | save your login credentials specified above to your config | N/A |
 
