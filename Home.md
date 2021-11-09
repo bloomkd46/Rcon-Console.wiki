@@ -4,8 +4,10 @@
   - [Commands](#Commands)
   - [Options](#Options)
   - [Configuration](#Configuration)
-    - [Protocols](#Prototcols)
     - [Default Configuration](#Default-Configuration)
+    - [Configuration Options](#Configuration-Options)
+    - [Protocols](#Prototcols)
+
 ## Commands
 | Command | Description | example|
 |:-|-| - |
@@ -21,6 +23,18 @@
 | -P, --port | set the port for that session | 25575 |
 
 ## Configuration
+To view run 
+```bash
+rcon config #This will display your config in multi-line format
+```
+To reset run
+```bash
+rcon config reset #This will reset your config to the default values
+```
+To change run
+```bash
+rcon config edit #Press enter to use the default value, otherwise, type in a custom value
+```
 ### Default Configuration
 ```json
 {
