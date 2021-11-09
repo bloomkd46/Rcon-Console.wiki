@@ -1,3 +1,4 @@
+# Welcome to the Rcon Console wiki!
 ## Commands
 | Command | Description |
 |:-|-|
