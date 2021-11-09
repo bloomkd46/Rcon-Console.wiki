@@ -29,16 +29,25 @@
     "password": "password",
     "options": {
         "protocol": "tcp",
-        "protocol-notes": "options are tcp or udp (Case Insensitive)",
         "tcp": true,
-        "tcp-notes": "This will automaticly update based off of what protocol is configured to",
         "challenge": true,
-        "challenge-notes": "true to use the challenge protocol (default true)"
     },
     "keepAlive": true,
     "betaUpdates": false
 }
 ```
+### Configuration Options
+| Key | Description | Default Value | Type |
+|:-|-|-|-|
+| host | The host to connect to | localhost | String |
+| port | The port of the host to connect to | 25575 | Integer |
+| password | The Rcon password configured on your server | password | String |
+| options.protocol | The protocol to use (TCP or UDP) | TCP | String |
+| options.tcp | Ignore this field, it auto-updates based on your options.protocol (soon to be deprecated) | N/A | Boolean |
+| options.challenge | Whether to use the challenge protocol or not | true | Boolean |
+| keepAlive | Whether or not to try to reconnect if the connection is closed | true | Boolean |
+| betaUpdates | Whether or not if it should notify you about pre-releases on start | false | Boolean |
+
 ### Protocols
 Here's a non-exhaustive list of which games use which options:
 
