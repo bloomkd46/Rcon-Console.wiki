@@ -9,11 +9,17 @@
     - [Protocols](#Prototcols)
 
 ## Commands
-| Command | Description | example|
+##### note: [] means optional 
+| Command | Description | example command |
 |:-|-| - |
-| help | display the help menu | rcon help|
-| [command] | command to run once connected (use quotations if more than 2 words) | rcon summon lightning_bolt |
-| config | view your current configuration (see [configuration](#Configuration))
+| help | display the help menu | `rcon help` |
+| [command] | command to run once connected (use quotations if more than 2 words) | `rcon summon lightning_bolt` |
+| config | view your current configuration (see [configuration](#Configuration)) | `rcon config` |
+| config edit | edit your configuration (see [configuration](#Configuration)) | `rcon config edit` |
+| config reset | reset your configuration (see [configuration](#Configuration)) | `rcon config reset` |
+| rebuild | re-install all files (does not reset your configuration) | `rcon rebuild` |
+| update [version] | updates Rcon-Console to specified version if provided, otherwise updates to latest version | `rcon update` |
+| uninstall | uninstalls Rcon-Console | `rcon uninstall` |
 
 ## Options
 | Option | Description | Default |
