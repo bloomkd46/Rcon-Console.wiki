@@ -1,8 +1,13 @@
+# Rcon-Console
+
+- [Rcon-Console](#Rcon-Console)
+  - [Commands](##Commands)
 ## Commands
-| Command | Description |
-|:-|-|
-| help | display the help menu |
-| [command] | command to run once connected (use quotations if more than 2 words) |
+| Command | Description | example|
+|:-|-| - |
+| help | display the help menu | rcon help|
+| [command] | command to run once connected (use quotations if more than 2 words) | rcon summon lightning_bolt |
+| config | view your current configuration (see [configuration](#configuration))
 
 ## Options
 | Option | Description | Default |
