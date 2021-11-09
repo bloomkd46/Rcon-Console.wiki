@@ -1,4 +1,5 @@
 # Rcon-Console
+##### note: [] means optional, <> means required
 
 - [Rcon-Console](#Rcon-Console)
   - [Commands](#Commands)
@@ -9,7 +10,6 @@
     - [Protocols](#Prototcols)
 
 ## Commands
-##### note: [] means optional 
 | Command | Description | example command |
 |:-|-| - |
 | help | display the help menu | `rcon help` |
