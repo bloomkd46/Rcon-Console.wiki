@@ -41,6 +41,7 @@ To change run
 rcon config edit #Press enter to use the default value, otherwise, type in a custom value
 ```
 ### Default Configuration
+[![default_config](../lib/lock/config.json)]
 ```json
 {
     "host": "localhost",
