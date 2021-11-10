@@ -1,4 +1,11 @@
+<span align="center">
+
 # Rcon-Console
+[![version](https://badgen.net/npm/v/rcon-console?cache=300)](https://www.npmjs.com/package/rcon-console)
+[![downloads](https://badgen.net/npm/dt/rcon-console?cache=300&scale=1.15)](https://npmcharts.com/compare/rcon-console?minimal=true)
+[![license](https://badgen.net/github/license/bloomkd46/rcon-console)](https://github.com/bloomkd46/rcon-console/blob/master/LICENSE.md)
+
+</span>
 
 ## Commands
 > note: [] means optional, <> means required
@@ -77,6 +84,5 @@ Here's a non-exhaustive list of which games use which options:
 | Any GoldSrc game  | UDP       | Yes       |
 | Call of Duty      | UDP       | No        |
 
-Source games include CS:S, CS:GO, TF2, etc. GoldSrc games include CS 1.6, TFC, Ricochet (lol), etc.
-
+> Source games include CS:S, CS:GO, TF2, etc. GoldSrc games include CS 1.6, TFC, Ricochet (lol), etc.
 If there's a game you know uses a certain protocol, feel free to submit a [feature request](../issues/new?assignees=bloomkd46&labels=enchancment&template=feature-request.yaml&title=Feature+Request%3A+)
