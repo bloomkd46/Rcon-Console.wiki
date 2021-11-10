@@ -41,7 +41,7 @@ To change run
 rcon config edit #Press enter to use the default value, otherwise, type in a custom value
 ```
 ### Default Configuration
-[![default_config](https://github.com/bloomkd46/Rcon-Console/raw/master/lib/lock/default_config.json)]
+[![json](https://github.com/bloomkd46/Rcon-Console/raw/master/lib/lock/default_config.json)]
 ```json
 {
     "host": "localhost",
