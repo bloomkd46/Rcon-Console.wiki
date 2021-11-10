@@ -66,9 +66,9 @@ rcon config edit #Press enter to use the default value, otherwise, type in a cus
 | host | The host to connect to | localhost | String |
 | port | The port of the host to connect to | 25575 | Integer |
 | password | The Rcon password configured on your server | password | String |
-| options.protocol | The protocol to use (TCP or UDP, see [protocol](#protocol)) | TCP | String |
+| options.protocol | The protocol to use (TCP or UDP, see [protocols](#protocols)) | TCP | String |
 | options.tcp | Ignore this field, it auto-updates based on your options.protocol (soon to be deprecated) | N/A | Boolean |
-| options.challenge | Whether to use the challenge protocol or not (see [protocol](#protocol))| true | Boolean |
+| options.challenge | Whether to use the challenge protocol or not (see [protocols](#protocols))| true | Boolean |
 | keepAlive | Whether or not to try to reconnect if the connection is closed | true | Boolean |
 | betaUpdates | Whether or not if it should notify you about pre-releases on start | false | Boolean |
 
