@@ -84,4 +84,4 @@ Here's a non-exhaustive list of which games use which options:
 
 Source games include CS:S, CS:GO, TF2, etc. GoldSrc games include CS 1.6, TFC, Ricochet (lol), etc.
 
-If there's a game you know uses a certain protocol, feel free to submit a [feature request](https://github.com/bloomkd46/rcon-console/issues/new?assignees=bloomkd46&labels=enchancment&template=feature-request.yaml&title=Feature+Request%3A+)
+If there's a game you know uses a certain protocol, feel free to submit a [feature request](../rcon-console/issues/new?assignees=bloomkd46&labels=enchancment&template=feature-request.yaml&title=Feature+Request%3A+)
