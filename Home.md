@@ -1,5 +1,5 @@
 # Rcon-Console
-##### note: [] means optional, <> means required
+> note: [] means optional, <> means required
 
 - [Rcon-Console](#Rcon-Console)
   - [Commands](#Commands)
